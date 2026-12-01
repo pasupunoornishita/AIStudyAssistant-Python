@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+node_modules/
+dist/
+dist-ssr/
+build/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.user
